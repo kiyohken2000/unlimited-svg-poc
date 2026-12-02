@@ -3,7 +3,7 @@
 Reads outputs/<quant>/<stem>/meta.json (+ render.png) and baseline/<stem>/,
 then writes:
   results/runs.csv       one row per (quant, image): run measurements + quality
-  results/summary.csv    mean per quant (original images only)
+  results/summary.csv    mean per (group, quant); group = drawn (syn_*) / photo_illust; logos excluded
   results/detail_variants.csv  reduced-detail variants (<stem>__<variant>) vs their original
   outputs/compare/<stem>.png  input | baseline | F16 | Q8_0 | Q5_K_M | Q4_K_M
 
@@ -159,13 +159,22 @@ def main() -> None:
         v = [x for x in vals if isinstance(x, (int, float))]
         return round(sum(v) / len(v), 3) if v else None
 
+    def group(stem: str) -> str | None:
+        if stem.startswith("syn_logo"):
+            return None                      # use-case trial, not part of the quant comparison
+        return "drawn" if stem.startswith("syn_") else "photo_illust"
+
     summary = []
-    for q in QUANTS:
-        rs = [r for r in rows if r["quant"] == q]
+    for g in ("drawn", "photo_illust"):
+      for q in QUANTS:
+        rs = [r for r in rows if r["quant"] == q and group(r["source_image"]) == g]
         if not rs:
             continue
+        ok = [r for r in rs if r["parsed"] and r["rendered"]]
         summary.append({
+            "group": g,
             "quant": q,
+            "mean_total_s_valid": mean([r["total_s"] for r in ok]),
             "n_images": len(rs),
             "valid_svg_rate": round(sum(1 for r in rs if r["parsed"] and r["rendered"]) / len(rs), 3),
             "loops": sum(1 for r in rs if str(r["stop_reason"]).startswith("loop")),
