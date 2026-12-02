@@ -3,7 +3,8 @@
 Reads outputs/<quant>/<stem>/meta.json (+ render.png) and baseline/<stem>/,
 then writes:
   results/runs.csv       one row per (quant, image): run measurements + quality
-  results/summary.csv    mean per quant
+  results/summary.csv    mean per quant (original images only)
+  results/detail_variants.csv  reduced-detail variants (<stem>__<variant>) vs their original
   outputs/compare/<stem>.png  input | baseline | F16 | Q8_0 | Q5_K_M | Q4_K_M
 
 Quality = SSIM (scikit-image, grayscale, data_range 255) computed on the image's
@@ -25,11 +26,14 @@ import csv
 import json
 from pathlib import Path
 
+import sys
+
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from skimage.metrics import structural_similarity
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
 QUANTS = ["F16", "Q8_0", "Q5_K_M", "Q4_K_M"]
 SIZE = 2048
 EVAL_LONG = 512
@@ -93,9 +97,15 @@ def main() -> None:
     rows = []
     stems = sorted({p.parent.name for q in QUANTS for p in (ROOT / "outputs" / q).glob("*/meta.json")})
     for stem in stems:
-        src = next((ROOT / "test_images").glob(f"{stem}.*"))
+        orig, _, variant = stem.partition("__")
+        src = next((ROOT / "test_images").glob(f"{orig}.*"))
         box = content_box(src)
         inp = Image.open(ROOT / "outputs/_inputs" / f"{stem}.png").convert("RGB").crop(box)
+        orig_inp_p = ROOT / "outputs/_inputs" / f"{orig}.png"
+        if not orig_inp_p.exists():
+            from preprocess import prepare
+            prepare(src, space_jpeg=True).save(orig_inp_p)
+        orig_inp = Image.open(orig_inp_p).convert("RGB").crop(box)
         bmeta_p = ROOT / "baseline" / stem / "meta.json"
         bmeta = json.loads(bmeta_p.read_text()) if bmeta_p.exists() else {}
         base = load_render(ROOT / "baseline" / stem / "render.png", box) if bmeta.get("rendered") else None
@@ -108,6 +118,8 @@ def main() -> None:
             r = load_render(ROOT / "outputs" / q / stem / "render.png", box) if m.get("rendered") else None
             cells.append((f"{q} ({m['output_tokens']} tok, {m['stop_reason']})", r))
             rows.append({
+                "variant": variant or "original",
+                "source_image": orig,
                 **{k: m.get(k) for k in ("quant", "image", "stop_reason", "svg_found", "parsed", "rendered",
                                          "n_elements", "n_paths", "output_tokens", "load_s", "image_encode_s",
                                          "time_to_first_output_s", "generation_s", "tok_per_s", "total_s",
@@ -116,6 +128,7 @@ def main() -> None:
                 "baseline_tokens": bmeta.get("total_tokens"),
                 "ssim_vs_baseline": ssim(r, base),
                 "ssim_vs_input": ssim(r, inp),
+                "ssim_vs_original": ssim(r, orig_inp),
                 "baseline_ssim_vs_input": ssim(base, inp),
             })
         compare_sheet(stem, box, cells)
@@ -124,6 +137,18 @@ def main() -> None:
     res.mkdir(exist_ok=True)
     if not rows:
         print("no runs found")
+        return
+    variant_rows = [r for r in rows if r["variant"] != "original"]
+    if variant_rows:
+        vr = sorted([r for r in rows if r["source_image"] in {x["source_image"] for x in variant_rows}
+                     and r["quant"] in {x["quant"] for x in variant_rows}],
+                    key=lambda r: (r["source_image"], r["quant"], r["variant"] != "original", r["variant"]))
+        with (res / "detail_variants.csv").open("w", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=list(vr[0].keys()))
+            w.writeheader()
+            w.writerows(vr)
+    rows = [r for r in rows if r["variant"] == "original"]
+    if not rows:
         return
     with (res / "runs.csv").open("w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))

@@ -49,7 +49,7 @@ CLI = LLAMA / "build/bin/llama-mtmd-cli"
 GGUF = ROOT / "models/gguf"
 MMPROJ = GGUF / "mmproj-Unlimited-SVG-F16.gguf"
 SVG_RE = re.compile(r"<svg\b.*?</svg>", re.DOTALL)
-TS_RE = re.compile(r"^(\d+)\.(\d+)\.(\d+)\.(\d+) ")  # h.mm.ss.mmm prefix of llama log lines
+TS_RE = re.compile(r"^(\d+)\.(\d+)\.(\d+)\.(\d+) ")  # m.ss.mmm.uuu prefix of llama log lines (time since start)
 
 _TOK: Tokenizer | None = None
 
@@ -97,8 +97,8 @@ def parse_log(log: str) -> dict:
         m = TS_RE.match(line)
         if not m:
             return None
-        h, mm, ss, ms = map(int, m.groups())
-        return h * 3600 + mm * 60 + ss + ms / 1000
+        mins, secs, ms, us = map(int, m.groups())
+        return mins * 60 + secs + ms / 1e3 + us / 1e6
 
     out: dict = {}
     for line in log.splitlines():
