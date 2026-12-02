@@ -6,6 +6,7 @@ This repository checks whether Baidu's [Unlimited-SVG](https://huggingface.co/ba
 - **Decisions made during the work:** `docs/DECISIONS.md` (D1–D10)
 - **Original plan:** `docs/HANDOFF_unlimited-svg-local-poc.md`
 - **Test images:** `docs/TEST_IMAGES.md`
+- **Blog post (Japanese):** `blog/unlimited-svg-local.md`
 
 **Status (2026-12-02):** Verification is finished and building the app is on hold (see "使い所の検討と現時点の判断" in Chapter 8 of the report). Diagrams, logos and icons are practical. Photos are not.
 
