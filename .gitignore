@@ -56,3 +56,4 @@ baseline/*/input_*.png
 baseline/*/render.png
 baseline/photo_*/
 baseline/illust_*/
+!test_images/syn_*.jpg

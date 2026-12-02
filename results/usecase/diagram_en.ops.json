@@ -1,0 +1,10 @@
+[
+ {"op": "set_text", "id": "heading-text-1", "text": "Image-to-SVG conversion flow"},
+ {"op": "set_text", "id": "input-image-text-1", "text": "Input image"},
+ {"op": "set_text", "id": "tokenization-interface-text-1", "text": "Vision encoder"},
+ {"op": "set_text", "id": "svg-generation-text-1", "text": "SVG generation"},
+ {"op": "set_text", "id": "notes-panel-text-1", "text": "Notes"},
+ {"op": "set_text", "id": "notes-panel-text-2", "text": "① Fit the long edge to 2048 px and center it on a gray canvas"},
+ {"op": "set_text", "id": "notes-panel-text-3", "text": "② Composite transparent areas onto white before encoding"},
+ {"op": "set_text", "id": "notes-panel-text-4", "text": "③ The output can exceed 10,000 tokens"}
+]

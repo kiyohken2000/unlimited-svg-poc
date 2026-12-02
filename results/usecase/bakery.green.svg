@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#30823a" />
+      <stop offset=".35" stop-color="#408e3f" />
+      <stop offset=".7" stop-color="#30823a" />
+      <stop offset="1" stop-color="#408e3f" />
+    </linearGradient>
+    <radialGradient id="face" cx=".43" cy=".35" r=".76">
+      <stop offset="0" stop-color="#faf5e5" />
+      <stop offset=".72" stop-color="#f8f2df" />
+      <stop offset="1" stop-color="#f3ecd7" />
+    </radialGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#398b3f" />
+      <stop offset=".5" stop-color="#308239" />
+      <stop offset="1" stop-color="#409144" />
+    </linearGradient>
+    <linearGradient id="carving" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#398b3f" />
+      <stop offset=".5" stop-color="#308239" />
+      <stop offset="1" stop-color="#409144" />
+    </linearGradient>
+    <path id="leaf" d="M0 0C-17-4-25-21-17-34-13-43-4-43 0-34 4-43 13-43 17-34 25-21 17-4 0 0Z" />
+  </defs>
+  <g id="outer-rim">
+    <circle cx="512" cy="512" r="433" fill="url(#rim)" id="outer-rim-circle-1" />
+    <circle cx="512" cy="512" r="429" fill="none" stroke="#61b664" stroke-width="2" opacity=".55" id="outer-rim-circle-2" />
+    <circle cx="512" cy="512" r="425" fill="none" stroke="#1e7835" stroke-width="2" opacity=".45" id="outer-rim-circle-3" />
+    <circle cx="512" cy="512" r="421" fill="none" stroke="#61b560" stroke-width="2" opacity=".35" id="outer-rim-circle-4" />
+    <circle cx="512" cy="512" r="417" fill="none" stroke="#1e7835" stroke-width="2" opacity=".35" id="outer-rim-circle-5" />
+    <circle cx="512" cy="512" r="413" fill="none" stroke="#61b560" stroke-width="2" opacity=".35" id="outer-rim-circle-6" />
+    <circle cx="512" cy="512" r="409" fill="none" stroke="#1e7835" stroke-width="2" opacity=".4" id="outer-rim-circle-7" />
+    <circle cx="512" cy="512" r="405" fill="none" stroke="#61b560" stroke-width="2" opacity=".4" id="outer-rim-circle-8" />
+  </g>
+  <g id="inset-border">
+    <circle cx="512" cy="512" r="391" fill="#fcf7e8" stroke="#2b863e" stroke-width="4" id="inset-border-circle-1" />
+    <circle cx="512" cy="512" r="385" fill="url(#face)" stroke="#b7a17b" stroke-width="2" id="inset-border-circle-2" />
+    <circle cx="512" cy="512" r="380" fill="none" stroke="#fffdf3" stroke-width="3" opacity=".8" id="inset-border-circle-3" />
+  </g>
+  <g id="central-carving" fill="url(#carving)" stroke="#288039" stroke-width="2" stroke-linejoin="round">
+    <path d="M512 303C500 303 494 312 494 324 483 312 470 313 462 322 453 331 456 343 464 352 453 360 453 373 462 383 453 392 453 404 462 414 453 423 453 435 462 445 453 454 453 466 462 476 453 485 454 498 463 508 470 517 480 523 492 524 495 538 503 546 512 546 521 546 529 538 532 524 544 523 554 517 561 508 570 498 571 485 562 476 571 466 571 454 562 445 571 435 571 423 562 414 571 404 571 392 562 383 571 373 571 360 562 352 570 343 573 331 564 322 556 313 543 312 532 324 532 312 525 303 512 303Z" id="central-carving-path-1" />
+    <path d="M512 307C506 307 502 312 502 320V530C502 538 506 542 512 542 518 542 522 538 522 530V320C522 312 518 307 512 307Z" fill="#409144" stroke="none" id="central-carving-path-2" />
+    <path d="M512 315V534" fill="none" stroke="#61b660" stroke-width="2" opacity=".65" id="central-carving-path-3" />
+    <path d="M512 375C504 375 499 380 499 387 499 394 504 399 512 399 520 399 525 394 525 387 525 380 520 375 512 375Z" fill="#faf5e5" stroke="#288039" stroke-width="2" id="central-carving-path-4" />
+    <path d="M512 425C504 425 499 430 499 437 499 444 504 449 512 449 520 449 525 444 525 437 525 430 520 425 512 425Z" fill="#faf5e5" stroke="#288039" stroke-width="2" id="central-carving-path-5" />
+    <path d="M512 475C504 475 499 480 499 487 499 494 504 499 512 499 520 499 525 494 525 487 525 480 520 475 512 475Z" fill="#faf5e5" stroke="#288039" stroke-width="2" id="central-carving-path-6" />
+    <path d="M512 375V399M512 425V449M512 475V499" fill="none" stroke="#288039" stroke-width="2" id="central-carving-path-7" />
+    <path d="M466 328C462 335 464 343 470 349M466 365C462 372 464 379 470 385M466 401C462 408 464 415 470 421M466 437C462 444 464 451 470 457M466 473C462 480 464 487 470 493M560 328C564 335 562 343 556 349M560 365C564 372 562 379 556 385M560 401C564 408 562 415 556 421M560 437C564 444 562 451 556 457M560 473C564 480 562 487 556 493" fill="none" stroke="#61b660" stroke-width="2" opacity=".65" id="central-carving-path-8" />
+    <path d="M478 512C483 518 490 520 498 520M546 512C541 518 534 520 526 520" fill="none" stroke="#61b660" stroke-width="2" opacity=".6" id="central-carving-path-9" />
+  </g>
+  <g id="lettering" fill="#25803a" font-size="68">
+    <text x="512" y="676" text-anchor="middle" font-family="'Yu Mincho','Hiragino Mincho ProN','Noto Serif CJK JP',serif" font-size="73" font-weight="600" textLength="465" lengthAdjust="spacingAndGlyphs" id="lettering-text-1">森のパン工房</text>
+    <text x="512" y="766" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="55" textLength="378" lengthAdjust="spacingAndGlyphs" id="lettering-text-2">MORI BAKERY</text>
+    <text x="512" y="821" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="28" textLength="179" lengthAdjust="spacingAndGlyphs" id="lettering-text-3">SINCE 2019</text>
+  </g>
+</svg>

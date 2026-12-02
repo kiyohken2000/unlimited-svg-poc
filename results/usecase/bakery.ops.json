@@ -1,0 +1,4 @@
+[
+ {"op": "recolor", "from": "#6e4226", "to": "#2e7d32", "tolerance": 110, "keep_shading": true},
+ {"op": "delete", "id": "background"}
+]
