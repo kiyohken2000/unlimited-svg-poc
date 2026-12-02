@@ -1,0 +1,49 @@
+# --- Model weights / checkpoints (never commit) ---
+models/
+weights/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.mlmodel
+*.mlpackage/
+
+# --- Hugging Face / downloads cache ---
+.cache/
+hf_cache/
+
+# --- External source trees (tracked in their own git repos) ---
+llama.cpp/
+vendor/
+
+# --- Generated outputs (SVG / rendered PNG / comparison images) ---
+outputs/*
+!outputs/.gitkeep
+
+# --- Test images: user-provided, decide later whether to commit ---
+test_images/*
+!test_images/.gitkeep
+
+# --- Python / uv ---
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- Scratch / logs ---
+_temp/
+*.log
+*.tmp
+
+# --- Secrets ---
+.env
+.env.*
+
+# --- OS / editor ---
+.DS_Store
+.vscode/
+.idea/
