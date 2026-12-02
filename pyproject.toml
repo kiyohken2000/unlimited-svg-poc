@@ -5,6 +5,7 @@ requires-python = ">=3.12"
 dependencies = [
     "httpx>=0.29.0",
     "huggingface-hub>=2.5.0",
+    "lxml>=6.2.1",
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
     "pillow>=13.0.0",

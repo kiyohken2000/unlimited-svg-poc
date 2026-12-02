@@ -57,3 +57,4 @@ baseline/*/render.png
 baseline/photo_*/
 baseline/illust_*/
 !test_images/syn_*.jpg
+results/edit_eval/*.server.log

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g id="background">
+    <path d="M46 0H978V1024H46Z" fill="#ffffff" id="background-path-1" />
+  </g>
+
+  <g id="flow-connectors" fill="#202b3b">
+    <path d="M511 129H514V190H518L512 205 507 190H511Z" id="flow-connectors-path-1" />
+    <path d="M511 297H514V357H518L512 372 507 357H511Z" id="flow-connectors-path-2" />
+    <path d="M511 556H514V627H518L512 642 507 627H511Z" id="flow-connectors-path-3" />
+    <path d="M511 735H514V823H518L512 838 507 823H511Z" id="flow-connectors-path-4" />
+    <path d="M688 463H739V459L754 465 739 471V467H688Z" id="flow-connectors-path-5" />
+    <path d="M846 420V254H713V258L699 252 713 246V250H849V420Z" id="flow-connectors-path-6" />
+  </g>
+
+  <g id="start" font-size="14">
+    <path d="M390 48H634C643 48 650 55 650 64V113C650 122 643 129 634 129H390C381 129 374 122 374 113V64C374 55 381 48 390 48Z" fill="#dbfbdf" stroke="#202b3b" stroke-width="4" id="start-path-1" />
+    <text x="512" y="98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="29" fill="#080d1c" data-ocr="Start" id="start-text-1">Start</text>
+  </g>
+
+  <g id="load-image" font-size="14">
+    <path d="M344 207H680C689 207 696 214 696 223V281C696 290 689 297 680 297H344C335 297 328 290 328 281V223C328 214 335 207 344 207Z" fill="#dceaff" stroke="#202b3b" stroke-width="4" id="load-image-path-1" />
+    <text x="512" y="259" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="29" fill="#080d1c" data-ocr="Load image" id="load-image-text-1">Load image</text>
+  </g>
+
+  <g id="validation-decision" font-size="14">
+    <path d="M512 374 686 465 512 557 339 465Z" fill="#fcf3c7" stroke="#202b3b" stroke-width="4" id="validation-decision-path-1" />
+    <text x="512" y="475" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="29" fill="#080d1c" data-ocr="Valid SVG?" id="validation-decision-text-1">Valid SVG?</text>
+  </g>
+
+  <g id="retry" font-size="14">
+    <path d="M771 420H923C932 420 939 427 939 436V494C939 503 932 510 923 510H771C762 510 756 503 756 494V436C756 427 762 420 771 420Z" fill="#fde3e3" stroke="#202b3b" stroke-width="4" id="retry-path-1" />
+    <text x="847" y="473" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="29" fill="#080d1c" data-ocr="Retry" id="retry-text-1">Retry</text>
+  </g>
+
+  <g id="render-processing" font-size="14">
+    <path d="M344 644H680C689 644 696 651 696 660V719C696 728 689 735 680 735H344C335 735 328 728 328 719V660C328 651 335 644 344 644Z" fill="#dceaff" stroke="#202b3b" stroke-width="4" id="render-processing-path-1" />
+    <text x="512" y="700" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="29" fill="#080d1c" data-ocr="Render PNG" id="render-processing-text-1">Render PNG</text>
+  </g>
+
+  <g id="end" font-size="14">
+    <path d="M390 840H634C643 840 650 847 650 856V904C650 913 643 920 634 920H390C381 920 374 913 374 904V856C374 847 381 840 390 840Z" fill="#dbfbdf" stroke="#202b3b" stroke-width="4" id="end-path-1" />
+    <text x="512" y="890" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="29" fill="#080d1c" data-ocr="End" id="end-text-1">End</text>
+  </g>
+
+  <g id="decision-labels" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#080d1c">
+    <text x="709" y="447" data-ocr="no" id="decision-labels-text-1">no</text>
+    <text x="541" y="599" data-ocr="yes" id="decision-labels-text-2">yes</text>
+  </g>
+</svg>

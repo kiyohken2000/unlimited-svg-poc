@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g id="background">
+    <path fill="#f8f9fa" d="M0 192H1024V832H0Z" id="background-path-1" />
+  </g>
+  <g id="square">
+    <path fill="#df2424" d="M60 272H300V492H60Z" id="square-path-1" />
+  </g>
+  <g id="circle">
+    <path fill="#16a149" d="M620 392C620 459 566 512 500 512 434 512 380 459 380 392 380 326 434 272 500 272 566 272 620 326 620 392Z" id="circle-path-1" />
+  </g>
+  <g id="triangle">
+    <path fill="#e9b500" d="M820 262 960 512H680Z" id="triangle-path-1" />
+  </g>
+  <g id="star">
+    <path fill="#8d2def" d="M180 542 209 622 294 625 228 678 251 759 180 712 109 759 132 678 66 625 151 622Z" id="star-path-1" />
+  </g>
+  <g id="rounded-outline-square">
+    <path fill="#111829" fill-rule="evenodd" d="M393 572H588C606 572 620 586 620 604V740C620 758 606 772 588 772H393C375 772 360 758 360 740V604C360 586 375 572 393 572ZM393 580C380 580 368 590 368 604V740C368 754 380 764 393 764H588C601 764 612 754 612 740V604C612 590 601 580 588 580Z" id="rounded-outline-square-path-1" />
+  </g>
+  <g id="upper-disc">
+    <path fill="#7caefd" d="M860 652C860 702 820 742 780 742 730 742 690 702 690 652 690 602 730 562 780 562 820 562 860 602 860 652Z" id="upper-disc-path-1" />
+  </g>
+  <g id="foreground-disc">
+    <path fill="#f184bd" d="M970 692C970 742 930 782 880 782 830 782 790 742 790 692 790 642 830 602 880 602 930 602 970 642 970 692Z" id="foreground-disc-path-1" />
+  </g>
+</svg>
