@@ -1,5 +1,7 @@
 # Baidu の画像→SVG 変換モデル「Unlimited-SVG」を M1 Mac でローカルに動かしてみた
 
+*What works locally, what doesn't, and what I learned about DRY sampling*
+
 2026 年 12 月 1 日、Baidu が画像を編集可能な SVG に変換するモデル「Unlimited-SVG」を公開しました（[PC Watch の記事](https://pc.watch.impress.co.jp/docs/news/2161304.html)）。MIT ライセンスのオープンウェイトで、DeepSeek-OCR がベースの 3.34B MoE（1 トークンあたりの活性パラメータは約 0.5B）です。
 
 公式の動作環境は「x86-64 Linux ＋ BF16 対応の NVIDIA GPU」ですが、活性パラメータ 0.5B なら Mac でも動くのでは、と思って試しました。最終的には「ローカルで画像を SVG に変換し、日本語の指示で編集するアプリ」が作れるかの検証まで進めています。
