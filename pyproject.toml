@@ -8,5 +8,6 @@ dependencies = [
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
     "pillow>=13.0.0",
+    "scikit-image>=0.26.0",
     "tokenizers>=0.23.3",
 ]
