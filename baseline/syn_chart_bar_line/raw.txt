@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <circle id="point" r="4" fill="#e32626" cy="200"/>
+  </defs>
+  <g id="background">
+    <path fill="#fff" d="M0 200H1024V824H0Z"/>
+  </g>
+  <g id="grid" fill="none" stroke="#e3e3e3" stroke-width="1">
+    <path d="M58 300H981M58 383H981M58 488H981M58 592H981M58 696H981"/>
+  </g>
+  <g id="sales" fill="#64a3f8">
+    <path d="M99 581H185V792H99Z"/>
+    <path d="M207 550H293V792H207Z"/>
+    <path d="M315 550H401V792H315Z"/>
+    <path d="M422 470H508V792H422Z"/>
+    <path d="M530 430H616V792H530Z"/>
+    <path d="M638 450H724V792H638Z"/>
+    <path d="M745 369H831V792H745Z"/>
+    <path d="M853 320H939V792H853Z"/>
+  </g>
+  <g id="axes" fill="none" stroke="#000" stroke-width="1">
+    <path d="M58 226H981V792H58Z"/>
+    <path d="M55 792H58M55 696H58M55 592H58M55 488H58M55 383H58M55 300H58"/>
+    <path d="M981 792H984M981 705H984M981 608H984M981 521H984M981 424H984M981 337H984M981 250H984"/>
+    <path d="M142 792V795M250 792V795M357 792V795M465 792V795M573 792V795M680 792V795M788 792V795M896 792V795"/>
+  </g>
+  <g id="sales-change" font-size="13">
+    <path d="M143 504 250 480 357 514 465 437 573 399 680 418 788 369 896 315" fill="none" stroke="#e32626" stroke-width="3" stroke-linejoin="round"/>
+    <use href="#point" x="143" y="304"/>
+    <use href="#point" x="250" y="280"/>
+    <use href="#point" x="357" y="314"/>
+    <use href="#point" x="465" y="237"/>
+    <use href="#point" x="573" y="199"/>
+    <use href="#point" x="680" y="218"/>
+    <use href="#point" x="788" y="169"/>
+    <use href="#point" x="896" y="115"/>
+  </g>
+  <g id="axes-labels" fill="#000" font-family="DejaVu Sans, Arial, sans-serif" font-size="11">
+    <g text-anchor="end">
+      <text x="50" y="796">0</text>
+      <text x="50" y="700">20</text>
+      <text x="50" y="596">40</text>
+      <text x="50" y="492">60</text>
+      <text x="50" y="388">80</text>
+      <text x="50" y="304">100</text>
+    </g>
+    <g>
+      <text x="992" y="796">0</text>
+      <text x="992" y="709">1</text>
+      <text x="992" y="612">2</text>
+      <text x="992" y="525">3</text>
+      <text x="992" y="428">4</text>
+      <text x="992" y="341">5</text>
+      <text x="992" y="254">6</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="142" y="816">Jan</text>
+      <text x="250" y="816">Feb</text>
+      <text x="357" y="816">Mar</text>
+      <text x="465" y="816">Apr</text>
+      <text x="573" y="816">May</text>
+      <text x="680" y="816">Jun</text>
+      <text x="788" y="816">Jul</text>
+      <text x="896" y="816">Aug</text>
+      <text x="0" y="200" transform="rotate(-90 168 345)">Sales (units)</text>
+      <text x="0" y="200" transform="rotate(-90 666 -153)">Conversion (%)</text>
+    </g>
+  </g>
+  <g id="legend" font-size="13">
+    <rect x="63" y="230" width="100" height="40" rx="2" fill="#fff" fill-opacity=".9" stroke="#d5d5d5"/>
+    <path d="M67 238H90V246H67Z" fill="#64a3f8"/>
+    <path d="M67 258H90" fill="none" stroke="#e32626" stroke-width="3"/>
+    <use href="#point" x="78" y="58"/>
+    <g fill="#000" font-family="DejaVu Sans, Arial, sans-serif" font-size="11">
+      <text x="99" y="246">Sales (k units)</text>
+      <text x="99" y="265">Conversion (%)</text>
+    </g>
+  </g>
+  <g id="title" fill="#000" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" text-anchor="middle">
+    <text x="519" y="222">Monthly sales and conversion</text>
+  </g>
+</svg>

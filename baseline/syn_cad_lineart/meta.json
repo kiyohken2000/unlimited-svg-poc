@@ -1,0 +1,55 @@
+{
+  "image": "syn_cad_lineart.png",
+  "space": "baidu/Unlimited-SVG",
+  "space_sha": "2db3cb362c5a8b6a25791fe48f571920e9b59688",
+  "model_revision_note": "Space loads baidu/Unlimited-SVG main (bf16, eager attn, torch 2.8.0, transformers 4.46.3)",
+  "prompt": "<image> SVG:",
+  "temperature": 0.0,
+  "max_tokens_per_take_requested": 30000,
+  "preprocess": "official (exif_transpose, flatten_alpha, pad 2048 bicubic gray127) + server JPEG q95",
+  "finished": false,
+  "stop_reason": "eos_without_close",
+  "svg_found": false,
+  "parsed": false,
+  "rendered": false,
+  "total_tokens": 2440,
+  "tokens_generated_all_takes": 2440,
+  "final_chars": 4259,
+  "restarts": 0,
+  "takes": [
+    {
+      "elapsed": 28.58,
+      "first_token_s": 0.4,
+      "error": null,
+      "chunks": 222,
+      "tokens": 1253,
+      "tok_per_s": 43.8,
+      "done": {
+        "done": true,
+        "tokens": 222,
+        "limit": 1253,
+        "prompt_tokens": 1060
+      },
+      "continuation": false,
+      "restarted": false
+    },
+    {
+      "elapsed": 28.58,
+      "first_token_s": 0.48,
+      "error": null,
+      "chunks": 157,
+      "tokens": 1187,
+      "tok_per_s": 41.5,
+      "done": {
+        "done": true,
+        "tokens": 157,
+        "limit": 1253,
+        "prompt_tokens": 2313
+      },
+      "continuation": true,
+      "restarted": false
+    }
+  ],
+  "gpu_seconds_approx": 57.2,
+  "created_utc": "2026-12-02T09:33:44+00:00"
+}

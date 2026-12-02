@@ -49,3 +49,10 @@ _temp/
 .DS_Store
 .vscode/
 .idea/
+
+# --- Baseline: keep SVG + meta, not the large preprocessed inputs / renders.
+#     Outputs derived from user-provided images stay local, like the images. ---
+baseline/*/input_*.png
+baseline/*/render.png
+baseline/photo_*/
+baseline/illust_*/

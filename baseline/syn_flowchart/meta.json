@@ -1,0 +1,36 @@
+{
+  "image": "syn_flowchart.png",
+  "space": "baidu/Unlimited-SVG",
+  "space_sha": "2db3cb362c5a8b6a25791fe48f571920e9b59688",
+  "model_revision_note": "Space loads baidu/Unlimited-SVG main (bf16, eager attn, torch 2.8.0, transformers 4.46.3)",
+  "prompt": "<image> SVG:",
+  "temperature": 0.0,
+  "max_tokens_per_take_requested": 30000,
+  "preprocess": "official (exif_transpose, flatten_alpha, pad 2048 bicubic gray127) + server JPEG q95",
+  "finished": true,
+  "stop_reason": "svg_closed",
+  "svg_found": true,
+  "parsed": true,
+  "rendered": true,
+  "total_tokens": 343,
+  "final_chars": 2999,
+  "restarts": 0,
+  "takes": [
+    {
+      "tokens": 343,
+      "elapsed": 23.35,
+      "first_token_s": 2.96,
+      "error": null,
+      "done": {
+        "done": true,
+        "tokens": 343,
+        "limit": 3060,
+        "prompt_tokens": 1060
+      },
+      "continuation": false,
+      "restarted": false
+    }
+  ],
+  "gpu_seconds_approx": 23.4,
+  "created_utc": "2026-12-02T09:30:58+00:00"
+}

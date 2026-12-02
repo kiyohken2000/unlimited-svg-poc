@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g id="background">
+    <path d="M47 0H977V1024H47Z" fill="#fff"/>
+  </g>
+  <g id="flow-connectors" fill="#202b3b">
+    <path d="M510 100H514V160H518L512 175 506 160H510Z"/>
+    <path d="M510 296H514V357H518L512 372 506 357H510Z"/>
+    <path d="M510 601H514V627H518L512 642 506 627H510Z"/>
+    <path d="M510 734H514V823H518L512 838 506 823H510Z"/>
+    <path d="M688 464H738V460L754 466 738 472V468H688Z"/>
+    <path d="M846 393V255H714V259L699 252 714 247V251H849V393Z"/>
+  </g>
+  <g id="start" font-size="13">
+    <path d="M390 48H634C643 48 650 55 650 64V113C650 122 643 129 634 129H390C381 129 374 122 374 113V64C374 55 381 48 390 48Z" fill="#dfffe8" stroke="#202b3b" stroke-width="4"/>
+    <text x="512" y="98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="29" fill="#080d1b" data-ocr="Start">Start</text>
+  </g>
+  <g id="load-image" font-size="13">
+    <path d="M339 207H675C686 207 693 214 693 224V273C693 283 686 290 675 290H339C329 290 322 283 322 273V224C322 214 329 207 339 207Z" fill="#d9e8fc" stroke="#202b3b" stroke-width="4"/>
+    <text x="512" y="247" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="29" fill="#080d1b" data-ocr="Load image">Load image</text>
+  </g>
+  <g id="validation-decision" font-size="13">
+    <path d="M512 374 686 466 512 559 338 466Z" fill="#fff4c5" stroke="#202b3b" stroke-width="4"/>
+    <text x="512" y="474" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="29" fill="#080d1b" data-ocr="Valid SVG?">Valid SVG?</text>
+  </g>
+  <g id="retry" font-size="13">
+    <path d="M771 421H925C933 421 939 427 939 435V485C939 494 933 500 925 500H771C762 500 756 494 756 485V435C756 427 762 421 771 421Z" fill="#ffe1e1" stroke="#202b3b" stroke-width="4"/>
+    <text x="873" y="471" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="29" fill="#080d1b" data-ocr="Retry">Retry</text>
+  </g>
+  <g id="render-project" font-size="13">
+    <path d="M343 623H681C690 623 696 630 696 639V688C696 697 690 704 681 704H343C334 704 327 697 327 688V639C327 630 334 623 343 623Z" fill="#d9e8fc" stroke="#202b3b" stroke-width="4"/>
+    <text x="512" y="699" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="29" fill="#080d1b" data-ocr="Render PNG">Render PNG</text>
+  </g>
+  <g id="end" font-size="13">
+    <path d="M384 840H637C645 840 650 846 650 854V905C650 913 645 919 637 919H384C377 919 374 913 374 905V854C374 846 377 840 384 840Z" fill="#dfffe8" stroke="#202b3b" stroke-width="4"/>
+    <text x="512" y="890" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="29" fill="#080d1b" data-ocr="End">End</text>
+  </g>
+  <g id="decision-labels" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#080d1b">
+    <text x="709" y="448" data-ocr="no">no</text>
+    <text x="541" y="600" data-ocr="yes">yes</text>
+  </g>
+</svg>
